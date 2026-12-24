@@ -1,6 +1,6 @@
 # searx.flisk.si: SearXNG for search.flisk.si, behind a token.
 # Pinned by digest so the entrypoint line we rewrite below cannot change under us.
-FROM searxng/searxng:2026.11.28-d96f0ec9b@sha256:cf1291dbfb8f21585ebbaeb2665d5ecd10431c62cbbcf6503301f362a9c3f6db
+FROM searxng/searxng:2026.12.20-a2522c85b@sha256:28f72cb4c9b3c6d3e9cf597c76ffb73dbb29d17af5bf666a99d8dae41fe06774
 
 COPY settings.yml /etc/searxng/settings.yml
 COPY flisk_gate.py /usr/local/searxng/flisk_gate.py
